@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:         
+  argocd/app-name: githubactions-go-llkpuulr
+  janus-idp.io/tekton: githubactions-go-llkpuulr
+  backstage.io/kubernetes-id: githubactions-go-llkpuulr
+  backstage.io/kubernetes-namespace: tssc-app 
+  app.kubernetes.io/part-of: githubactions-go-llkpuulr
+resources:
+  - deployment.yaml
+  - route.yaml
+  - service.yaml
